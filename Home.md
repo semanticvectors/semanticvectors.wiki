@@ -5,10 +5,13 @@
 ## Getting Started
 See [[GettingStarted]] and the maven semanticvectors artifact.
 More installation help can be found in the [[InstallationInstructions]].
-Java API Documentation is at http://htmlpreview.github.io/?https://github.com/semanticvectors/semanticvectors/blob/gh-pages/gh-pages/apidocs/index.html.
+
+Java API Documentation is at http://htmlpreview.github.io/?https://github.com/semanticvectors/semanticvectors/blob/gh-pages/apidocs/index.html.
+
 There are a range of [[SearchOptions]], and help on using [[SemanticVectors]] for [[DocumentSearch]].
 Some proposed research and development suggestions are on the [[Ideas]] page.
-Algorithms and Techniques
+
+##Algorithms and Techniques
 The models are created by applying concept mapping algorithms to term-document matrices created using Apache Lucene. The concept mapping algorithms supported by the package include Random Projection, Latent Semantic Analysis (LSA) and Reflective Random Indexing.
 
 Random Projection is the most scalable technique in practice, because it does not rely on the use of computationally intensive matrix decomposition algorithms. The application of Random Projection for Natural Language Processing (NLP) is descended from Pentti Kanerva's work on Sparse Distributed Memory, which in semantic analysis and text mining, this method has also been called Random Indexing. Singular Value Decomposition is also popular because it is better known, and has in some cases given better results on smaller datasets.
