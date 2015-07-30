@@ -1,4 +1,4 @@
-This page is intended as just the barebones, and assumes that you are already somewhat familiar with using java at a command prompt. More help can be found at the InstallationInstructions page.
+This page is intended as just the barebones, and assumes that you are already somewhat familiar with using java at a command prompt. More help can be found at the [[InstallationInstructions]] page.
 
 Please note that our deployment strategy changed in December 2014, to use the semanticvectors artifact in the [Maven Central Repository](https://oss.sonatype.org/#nexus-search;quick~semanticvectors).
 
@@ -13,7 +13,7 @@ All users should begin by installing java and checking that you can run java at 
 
 ## For Developers ##
 
-  * Install maven and svn (or a development environment that includes these: see [Development Enviroments](https://code.google.com/p/semanticvectors/wiki/HowToContribute#Development_Environments)).
+  * Install maven and svn (or a development environment that includes these: see [Development Enviroments](https://code.google.com/p/semanticvectors/wiki/[[HowToContribute]]#Development_Environments)).
     * To build the project from source, checkout the project from svn.
     * To use the project as a dependency in another project, use the following dependency in your `pom.xml` file:
 
@@ -27,8 +27,8 @@ All users should begin by installing java and checking that you can run java at 
 
   * Build as usual using `mvn install` or using your IDE.
 
-Developers will almost certainly want to read InstallationInstructions, HowToContribute, and perhaps ExampleClients as well as this page.
+Developers will almost certainly want to read [[InstallationInstructions]], [[HowToContribute]], and perhaps [[ExampleClients]] as well as this page.
 
 # Building and Searching Models #
 
-See [To\_Build\_and\_Search\_a\_Model](https://code.google.com/p/semanticvectors/wiki/InstallationInstructions#To_Build_and_Search_a_Model).
+See [To\_Build\_and\_Search\_a\_Model](https://code.google.com/p/semanticvectors/wiki/[[InstallationInstructions]]#To_Build_and_Search_a_Model).

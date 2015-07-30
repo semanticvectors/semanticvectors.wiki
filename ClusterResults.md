@@ -1,1 +1,1 @@
-See http://semanticvectors.googlecode.com/svn/javadoc/latest-stable/pitt/search/semanticvectors/ClusterResults.html
+See http://semanticvectors.googlecode.com/svn/javadoc/latest-stable/pitt/search/semanticvectors/[[ClusterResults]].html

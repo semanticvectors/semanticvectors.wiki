@@ -1,6 +1,6 @@
 This is a large topic on which much has been written. There are many many more papers we should add here, please feel free to write in with suggestions. Or even better, join the project and start adding them yourself.
 
-### Papers that talk about the SemanticVectors Package itself ###
+### Papers that talk about the [[SemanticVectors]] Package itself ###
 
 [Real, Complex, and Binary Semantic Vectors](http://www.puttypeg.net/papers/typed-vectors.pdf). Dominic Widdows, Trevor Cohen, Lance De Vine. Proceedings of the Sixth International Symposium on Quantum Interaction, Paris, France, 2012
 
@@ -10,11 +10,11 @@ This is a large topic on which much has been written. There are many many more p
 
 [Semantic Vectors: A Scalable Open Source Package and Online Technology Management Application](http://www.puttypeg.net/papers/semanticvectors.v2.pdf). Dominic Widdows, Kathleen Ferraro, 2008.
 
-### Papers that use the SemanticVectors Package to generate results ###
+### Papers that use the [[SemanticVectors]] Package to generate results ###
 
 _Please let us know if you have any articles to add to this list, it is really good for the project to know what results people have obtained using the software._
 
-See also ProjectsUsingSemanticVectors.
+See also [[ProjectsUsing[[SemanticVectors]]]].
 
 **New!** Newton, G. & A. Callahan & M. Dumontier. 2009. Semantic Journal Mapping for Search Visualization in a Large Scale Article Digital Library. Second Workshop on Very Large Digital Libraries at the European Conference on Digital Libraries (ECDL) 2009. http://gnewton.ca/u/gn/2009/ecdl2009Newton_20090723.pdf.
 
@@ -24,7 +24,7 @@ See also ProjectsUsingSemanticVectors.
 
 ### Core Papers on Random Projection ###
 
-(See also RandomProjection.)
+(See also [[RandomProjection]].)
 
 **New!** Pentti Kanerva. [Hyperdimensional Computing: An Introduction to Computing in Distributed Representation with High-Dimensional Random Vectors](http://www.springerlink.com/content/966151841g415165/). Cognitive Computation, 2009.
 

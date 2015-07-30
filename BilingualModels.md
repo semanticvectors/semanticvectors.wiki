@@ -21,12 +21,12 @@ To create a set of input corpora from the europarl files:
   1. Download the corpus from the above link
   1. Run the preprocessing script that ships with the corpus, e.g., `sentence-align-corpus.perl en fr` (it's a perl script, you will need perl for this).
     1. This step is currently buggy, as of September 2009. You need to edit line 16 of `sentence-align-corpus.perl` to read `my $dir = "txt";`.
-  1. Now copy and run the [chapter alignment script](http://code.google.com/p/semanticvectors/source/browse/trunk/scripts/europarl/chapters-as-files-align.perl) from the SemanticVectors scripts directory.
+  1. Now copy and run the [chapter alignment script](http://code.google.com/p/semanticvectors/source/browse/trunk/scripts/europarl/chapters-as-files-align.perl) from the [[SemanticVectors]] scripts directory.
   1. This should create a new directory for you in the `aligned-chapters` directory, e.g., `aligned-chapters/en-fr`, with the two directories `en` and `fr` with parallel contents.
 
-### Preprocessing for the MuchMore Springer Corpus ###
+### Preprocessing for the [[MuchMore]] Springer Corpus ###
 
-There have been some questions about how to build a model from the corpus of English and German medical abstracts from the MuchMore project. Remember, your target is to get two directories called `en` and `de` with identical filenames in them. Here's how to proceed:
+There have been some questions about how to build a model from the corpus of English and German medical abstracts from the [[MuchMore]] project. Remember, your target is to get two directories called `en` and `de` with identical filenames in them. Here's how to proceed:
 
   1. Download the (plain versions) of the corpora from http://muchmore.dfki.de/resources1.htm
   1. Unzip the files into `en` and `de` directories.
@@ -61,7 +61,7 @@ You should now be able to proceed as below.
 
 Once you have a corpus prepared, `cd` to the directory containing the two directories containing the parallel files.
 
-Now (having compiled the SemanticVectors source, having this and Lucene in your `classpath`, etc.,
+Now (having compiled the [[SemanticVectors]] source, having this and Lucene in your `classpath`, etc.,
   1. Run `java pitt.search.lucene.IndexBilingualFiles LANG1 LANG2`
   1. Now run `java pitt.search.semanticvectors.BuildBilingualIndex index LANG1 LANG2`
 

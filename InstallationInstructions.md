@@ -16,14 +16,14 @@ These sketch instructions presume that you're reasonably familiar with Java, Ant
 
 For versions before 5.0, you have to set up the dependencies on Lucene and other packages yourself as necessary.
 
-  * Make sure that you have the [Apache Lucene](http://lucene.apache.org/java/docs/) core and demo jar files (and the analyzers and queryparser jar files for Lucene and SemanticVectors versions 4.0 and higher).
+  * Make sure that you have the [Apache Lucene](http://lucene.apache.org/java/docs/) core and demo jar files (and the analyzers and queryparser jar files for Lucene and [[SemanticVectors]] versions 4.0 and higher).
     * Add the `lucene-analyzers-common-$VERSION.jar`, `lucene-core-$VERSION.jar`  `lucene-demo-$VERSION.jar`, and `lucene-queryparser-$VERSION.jar` to your `CLASSPATH`, where `$VERSION` is your Lucene version.
-    * For Lucene pre-4.0 (SemanticVectors pre-4.0), only Lucene core and demo jars are required. See also LuceneCompatibility.
+    * For Lucene pre-4.0 ([[SemanticVectors]] pre-4.0), only Lucene core and demo jars are required. See also [[LuceneCompatibility]].
     * To test this, run `java org.apache.lucene.demo.IndexFiles` on the directory containing the corpus from which you'd like to build a SemanticVector model. You'll need to do this anyway, so might as well do it first to check your Lucene installation.
 
 ## Binary Installation from Jar Distribution ##
 
-This is the simplest approach for just getting SemanticVectors working.
+This is the simplest approach for just getting [[SemanticVectors]] working.
 
   * Download the most recent `semanticvectors-*.*.jar` distribution from this site or from [maven central](http://search.maven.org/#browse%7C1990211094).
   * Add the semanticvectors-**.**.jar file (including full path) to your `CLASSPATH`.
@@ -44,43 +44,43 @@ If this fails or is too daunting (which it may be, there's a lot going on and ge
 
   * Create a Lucene index using the Lucene demo, by running `java org.apache.lucene.demo.IndexFiles -docs $PATH_TO_READ_YOUR_CORPUS [-index $PATH_TO_WRITE_YOUR_INDEX]`.
     * This will create a Lucene index in the new directory given by your `-index` argument (which defaults to the name `index` if you leave this flag out).
-  * Create term and document vectors by running `java pitt.search.semanticvectors.BuildIndex -luceneindexpath $INDEX_MADE_ABOVE`.
+  * Create term and document vectors by running `java pitt.search.semanticvectors.[[BuildIndex]] -luceneindexpath $INDEX_MADE_ABOVE`.
     * (In SV versions before 3.8, this path is given as the remaining command-line argument after all flags have been parsed.)
   * To search the resulting model, run `java pitt.search.semanticvectors.Search QUERYTERMS`.
-  * If the upper case term `NOT` appears in your `QUERYTERMS`, the query parser will add the terms preceding the `NOT` term and negate all the terms after it. See VectorNegation.
-  * To compare two concepts, run `java pitt.search.semanticvectors.CompareTerms "QUERYTERMS1" "QUERYTERMS2"`.
-  * For more information on searching, see SearchOptions.
-  * If you want to search for relevant documents, see DocumentSearch.
+  * If the upper case term `NOT` appears in your `QUERYTERMS`, the query parser will add the terms preceding the `NOT` term and negate all the terms after it. See [[VectorNegation]].
+  * To compare two concepts, run `java pitt.search.semanticvectors.[[CompareTerms]] "QUERYTERMS1" "QUERYTERMS2"`.
+  * For more information on searching, see [[SearchOptions]].
+  * If you want to search for relevant documents, see [[DocumentSearch]].
 
 ### Command-Line Flags ###
 
-For more on configuration options, see [CommandLineFlags](CommandLineFlags.md).
+For more on configuration options, see [[[CommandLineFlags]]]([[CommandLineFlags]].md).
 
 ## Training Cycles ##
 
-Models can be built in several phases by passing the document vectors back to rebuild new term vectors. See TrainingCycles.
+Models can be built in several phases by passing the document vectors back to rebuild new term vectors. See [[TrainingCycles]].
 
 ## Bilingual Models ##
 
-For instructions on building a bilingual model from a parallel corpus, see BilingualModels.
+For instructions on building a bilingual model from a parallel corpus, see [[BilingualModels]].
 
 ## Positional Indexes ##
 
-For instructions on building an index based on term positions, see PositionalIndexes.
+For instructions on building an index based on term positions, see [[PositionalIndexes]].
 
 ## Permutation Search ##
 
-Indexes can now be built that encode directional relationships between words. See PermutationSearch.
+Indexes can now be built that encode directional relationships between words. See [[PermutationSearch]].
 
 ## Clustering and Visualization ##
 
-Have some fun building clusters and pictures! Instructions are on the ClusteringAndVisualization page.
+Have some fun building clusters and pictures! Instructions are on the [[ClusteringAndVisualization]] page.
 
 ## Vector Store Formats ##
 
-The SemanticVectors package currently (as of version 1.6) supports two different vector store formats, a plain text format and an optimized format created by the Lucene I/O packages. For more information including format translation utilities, see VectorStoreFormats.
+The [[SemanticVectors]] package currently (as of version 1.6) supports two different vector store formats, a plain text format and an optimized format created by the Lucene I/O packages. For more information including format translation utilities, see [[VectorStoreFormats]].
 
 ## Developer API Docs ##
 
 See http://semanticvectors.googlecode.com/svn/javadoc/latest-stable/index.html
-Some useful information may be found in the ReleaseLog.
+Some useful information may be found in the [[ReleaseLog]].

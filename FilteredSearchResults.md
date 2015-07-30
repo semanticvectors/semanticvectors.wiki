@@ -4,7 +4,7 @@ Sometimes users want to filter search results based on some string matching crit
 
 As of release 2.4, this can be done using the `-vectorsearchfilterregex` command line flag.
 
-For example, if you want to find the chapters in the Bible that SemanticVectors associates most closely with the term `abraham`, just use
+For example, if you want to find the chapters in the Bible that [[SemanticVectors]] associates most closely with the term `abraham`, just use
 
 ```
 $ java pitt.search.semanticvectors.Search -searchvectorfile docvectors.bin abraham

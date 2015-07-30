@@ -1,6 +1,6 @@
-# Ideas #
+# [[Ideas]] #
 
-There are many natural ideas and suggestions for things to try with SemanticVectors. This page is meant to be a starting point. Feel free to add new ideas or comment on existing ones. Many ideas start as discussions in the [mailing list](https://groups.google.com/forum/?fromgroups#!forum/semanticvectors). Some ideas turn into engineering tasks and may eventually be tracked at [Issues](https://github.com/semanticvectors/semanticvectors/issues).
+There are many natural ideas and suggestions for things to try with [[SemanticVectors]]. This page is meant to be a starting point. Feel free to add new ideas or comment on existing ones. Many ideas start as discussions in the [mailing list](https://groups.google.com/forum/?fromgroups#!forum/semanticvectors). Some ideas turn into engineering tasks and may eventually be tracked at [Issues](https://github.com/semanticvectors/semanticvectors/issues).
 
 ## Engineering TODOs and Suggestions ##
 
@@ -18,7 +18,7 @@ Implementing incremental index updates for semantic vectors should be relatively
 
 So far, SV indexing is fast enough for most users, and much faster than Lucene indexing (in fairness, this is because Lucene does most of the actual work!). So incremental indexing has not been prioritized yet.
 
-On purely engineering grounds, incremental indexing should only be prioritized when rebuilding a SemanticVectors model is prohibitively time-consuming in the workflow "add incrementally to Lucene index, rebuild SemanticVectors model". If you're tempted to write to the mailing list requesting support for incremental indexing, please include these times and some information about how often you need to rebuild your indexes - this will give empirical as well as logical motivation.
+On purely engineering grounds, incremental indexing should only be prioritized when rebuilding a [[SemanticVectors]] model is prohibitively time-consuming in the workflow "add incrementally to Lucene index, rebuild [[SemanticVectors]] model". If you're tempted to write to the mailing list requesting support for incremental indexing, please include these times and some information about how often you need to rebuild your indexes - this will give empirical as well as logical motivation.
 
 Other pressing scientific motivation might arise from:
   * Dated / time varying corpora (e.g., analyzing the evolution of a news story over time).
@@ -29,18 +29,18 @@ Other pressing scientific motivation might arise from:
 
 There are many reasons for investigating the relationships between semantic vector models and formal ontology models including taxonomies, conceptual graphs, Cyc, RDF, Wikipedia relationships, etc.
 
-PredicationBasedSemanticIndexing results on Medline have been very promising, so extending these investigations beyond the biomedical domain is a natural step. Are the semantically valid generalizations that would enable us to model standard relationships like "is a" and "part of" as vector operators in some relatively comprehensive framework?
+[[PredicationBasedSemanticIndexing]] results on Medline have been very promising, so extending these investigations beyond the biomedical domain is a natural step. Are the semantically valid generalizations that would enable us to model standard relationships like "is a" and "part of" as vector operators in some relatively comprehensive framework?
 
 ## Composition with Real, Complex and Binary Vectors ##
 
-SV supports TypedVectors, but many questions about how best to implement Vector Symbolic Architectures (VSAs) over each ground field remain.
+SV supports [[TypedVectors]], but many questions about how best to implement Vector Symbolic Architectures (VSAs) over each ground field remain.
 
 This manifests itself in several ways, including:
   * What does it mean to "scale" a binary vector by a given real number "weight"?
-  * Do we need Fast Fourier Transforms (FFTs) for binding with real vectors, or is there a way to make [permutation](PermutationSearch.md) operators work appropriately?
+  * Do we need Fast Fourier Transforms (FFTs) for binding with real vectors, or is there a way to make [permutation]([[PermutationSearch]].md) operators work appropriately?
   * Should complex vectors in cartesian and circular [mode](http://semanticvectors.googlecode.com/svn/javadoc/latest-stable/pitt/search/semanticvectors/vectors/ComplexVector.Mode.html) be separated into separate classes?
 
-The work OrthographicVectors has exposed some of the frailties behind our existing assumptions in a very positive way, because orthographic word vectors can be combined in VSAs over different ground fields and produce markedly different results.
+The work [[OrthographicVectors]] has exposed some of the frailties behind our existing assumptions in a very positive way, because orthographic word vectors can be combined in VSAs over different ground fields and produce markedly different results.
 
 ## Modeling Continuous Variables ##
 
@@ -56,7 +56,7 @@ It's possible to create a vector for a record in a tabular dataset by binding ve
 
 ## Negation in PSI ##
 
-Use orthogonal negation in PredicationBasedSemanticIndexing and evaluate the results.
+Use orthogonal negation in [[PredicationBasedSemanticIndexing]] and evaluate the results.
 
 ## Semantic Type Inference ##
 
@@ -74,4 +74,4 @@ Compare results from n-gram modelling with vector positional indexing, for smoot
 
 ## Spelling Correction, Autosuggest, Autocomplete ##
 
-This would be a natural application for OrthographicVectors and positional term vectors. Can these techniques be used to supplement / improve existing text suggestion / correction algorithms?
+This would be a natural application for [[OrthographicVectors]] and positional term vectors. Can these techniques be used to supplement / improve existing text suggestion / correction algorithms?

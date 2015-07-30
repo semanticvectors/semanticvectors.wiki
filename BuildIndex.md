@@ -1,1 +1,1 @@
-See http://semanticvectors.googlecode.com/svn/javadoc/latest-stable/pitt/search/semanticvectors/BuildIndex.html
+See http://semanticvectors.googlecode.com/svn/javadoc/latest-stable/pitt/search/semanticvectors/[[BuildIndex]].html

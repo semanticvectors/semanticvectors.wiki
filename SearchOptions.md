@@ -1,14 +1,14 @@
 # Semantic Vectors Search Options #
 
-As the SemanticVectors package grows more sophisticated, the options for building and searching semantic vector indexes have grown more complex. The command line interface for all of these options is still all through [Search.java](http://semanticvectors.googlecode.com/svn/javadoc/latest-stable/pitt/search/semanticvectors/Search.html), which is by now quite complex but still (we hope) fairly usable and  maintainable.
+As the [[SemanticVectors]] package grows more sophisticated, the options for building and searching semantic vector indexes have grown more complex. The command line interface for all of these options is still all through [Search.java](http://semanticvectors.googlecode.com/svn/javadoc/latest-stable/pitt/search/semanticvectors/Search.html), which is by now quite complex but still (we hope) fairly usable and  maintainable.
 
 The purpose of this Wiki page is to document some of the search options in a slightly friendlier fashion: however, if any gradual discrepancies arise between this Wiki page and the code / javadoc in the svn repository, the svn repository should be regarded as more authoritative.
 
 ## Basic Searching ##
 
-Searching is performed using the command `java pitt.search.semanticvectors.Search QUERYARGS`, as documented in the InstallationInstructions.
+Searching is performed using the command `java pitt.search.semanticvectors.Search QUERYARGS`, as documented in the [[InstallationInstructions]].
 
-Search options are principally configured using command-line arguments. See CommandLineFlags for details and FlagConfig for a complete list of flags.
+Search options are principally configured using command-line arguments. See [[CommandLineFlags]] for details and [[FlagConfig]] for a complete list of flags.
 
 If none of the special command line arguments are given, the default behavior is to presume that the arguments given are all query terms to be looked up in a vector file called `termvectors.bin`. The query vector will be produced by adding up the vectors for all query terms, and the search will be performed using the cosine similarity measure.
 
@@ -18,15 +18,15 @@ The simplest way to find out more about these arguments is to run `java pitt.sea
 
 ## Other Useful Tools and Options ##
 
-See DocumentSearch, FilteredSearchResults, PermutationSearch, and ClusteringAndVisualization.
+See [[DocumentSearch]], [[FilteredSearchResults]], [[PermutationSearch]], and [[ClusteringAndVisualization]].
 
 ## File Arguments ##
 
-The Search program needs a file to look up vectors to form the query, and a file to search through vectors to find nearest neighbors. By default, these are the same file (`termvectors.bin`), but it's sometimes useful to have different files -- for example, to use term vectors to look up nearby documents, or to use terms from one language to look up neighbors from another (see BilingualModels).
+The Search program needs a file to look up vectors to form the query, and a file to search through vectors to find nearest neighbors. By default, these are the same file (`termvectors.bin`), but it's sometimes useful to have different files -- for example, to use term vectors to look up nearby documents, or to use terms from one language to look up neighbors from another (see [[BilingualModels]]).
 
 To change the file from which the queries are built, use the `-q` option. to change the file from which search results are found, use the `-s` option.
 
-See also VectorStoreFormats for a description of the formats that are supported for reading vectors from disk.
+See also [[VectorStoreFormats]] for a description of the formats that are supported for reading vectors from disk.
 
 ## Search Type Arguments ##
 
@@ -97,7 +97,7 @@ Searching term vectors, searchtype SUBSPACE ... Search output follows ...
 ...
 ```
 
-Careful readers will note that there is something wrong with these scores - they should never go above 1. I have been unable to track down the source of this problem, the unit tests for the orthogonalization VectorUtils all work just fine. Any help with this problem would be much appreciated.
+Careful readers will note that there is something wrong with these scores - they should never go above 1. I have been unable to track down the source of this problem, the unit tests for the orthogonalization [[VectorUtils]] all work just fine. Any help with this problem would be much appreciated.
 
 ### MAXSIM ###
 "Closest disjunction" - get vectors for each query term, score by measuring distance to each term and taking the minimum.
@@ -118,7 +118,7 @@ Searching term vectors, searchtype MAXSIM ... Search output follows ...
 ```
 
 ### PERMUTATION ###
-See PermutationSearch.
+See [[PermutationSearch]].
 
 ### PRINTQUERY ###
 Build an additive query vector (as with SUM and print out the query vector for debugging.

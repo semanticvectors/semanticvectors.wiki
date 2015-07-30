@@ -1,11 +1,11 @@
 ## Clustering ##
 
-A basic k-means clustering algorithm is built into SemanticVectors and can be used at the command line using the ClusterResults class. The `-numclusters` flag controls the number of clusters produced, and the `-numsearchresults` flag controls the number of search results that are clustered.
+A basic k-means clustering algorithm is built into [[SemanticVectors]] and can be used at the command line using the [[ClusterResults]] class. The `-numclusters` flag controls the number of clusters produced, and the `-numsearchresults` flag controls the number of search results that are clustered.
 
 For example, clustering the results for the term "pharaoh" often leads to some clusters that are clearly about the Pharaoh in the Joseph story in Genesis. and some clusters that are more clearly about the Pharaoh in the Moses story in Exodus.
 
 ```
-java pitt.search.semanticvectors.ClusterResults -numclusters 2 -numsearchresults 30 pharaoh
+java pitt.search.semanticvectors.[[ClusterResults]] -numclusters 2 -numsearchresults 30 pharaoh
 Cluster 0
 thin vestures badness fatfleshed zaphnathpaaneah meadow leanfleshed potipherah asenath favoured blasted kine stalk discreet interpret ill famine dearth awoke plenteousness joseph 
 Cluster 1
@@ -44,7 +44,7 @@ Note that the clustering algorithm is randomly initialized. It terminates when i
 
 There is also a basic visualization routine, implementing some of the work described in [Visualisation Techniques for Analysing Meaning](http://www.springerlink.com/content/148mwqt898j1vue9/) and elsewhere.
 
-  1. Build some vector indexes using `BuildIndex` or an alternative.
+  1. Build some vector indexes using `[[BuildIndex]]` or an alternative.
   1. In the directory with your vector indexes: `java pitt.search.semanticvectors.viz.PrincipalComponents $ARGS`.
     * `$ARGS` includes first regular semantic vectors flags, e.g., `-queryvectorfile` and `-numsearchresults`, followed by query terms.
 

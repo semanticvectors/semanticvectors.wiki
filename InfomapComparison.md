@@ -18,6 +18,6 @@ For these reasons, we recommend that new users who would are looking for a Laten
 
 ### Infomap Coocurrence Windows and Single-File Corpora ###
 
-One important part of the design of the Infomap WordSpace models is that they use cooccurrence in a text window (e.g. of 15 words) rather than cooccurrence within a given document to build similarities. Partly for this reason, you can build an Infomap model from a corpus file that consists of just one long document.
+One important part of the design of the Infomap [[WordSpace]] models is that they use cooccurrence in a text window (e.g. of 15 words) rather than cooccurrence within a given document to build similarities. Partly for this reason, you can build an Infomap model from a corpus file that consists of just one long document.
 
-In the first releases of SemanticVectors, this was not possible. However, since version 1.8 and ongoing, context window based models can be built with SemanticVectors using Lucene indexes that contain term position information. See PositionalIndexes.
+In the first releases of [[SemanticVectors]], this was not possible. However, since version 1.8 and ongoing, context window based models can be built with [[SemanticVectors]] using Lucene indexes that contain term position information. See [[PositionalIndexes]].

@@ -1,1 +1,1 @@
-See SemanticVectors.
+See [[SemanticVectors]].

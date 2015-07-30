@@ -25,24 +25,24 @@ Small incremental release to include IncrementalTermVectors training without pre
 
 Main change is using maven instead of ant as primary build and deployment system. See http://search.maven.org/#browse%7C551814572.
 
-This has several implications, now documented in GettingStarted and InstallationInstructions, but these may need checking and improving.
+This has several implications, now documented in [[GettingStarted]] and [[InstallationInstructions]], but these may need checking and improving.
 
 Other changes include:
-  * Factoring out the creation of elemental vectors and introducing the new [`-elementalmethod`](http://semanticvectors.googlecode.com/svn/javadoc/latest-stable/pitt/search/semanticvectors/FlagConfig.html#elementalmethod()) flag.
-  * Proper implementation of real PSI, thanks to use of ParallelColt for convolution binding operator.
+  * Factoring out the creation of elemental vectors and introducing the new [`-elementalmethod`](http://semanticvectors.googlecode.com/svn/javadoc/latest-stable/pitt/search/semanticvectors/[[FlagConfig]].html#elementalmethod()) flag.
+  * Proper implementation of real PSI, thanks to use of [[ParallelColt]] for convolution binding operator.
 
 ### Version 4.0 ###
 
   * Upgraded to Lucene 4.3.1.
     * This means that installation requires more lucene jars in classpath.
-  * Release of OrthographicVectors.
+  * Release of [[OrthographicVectors]].
   * Deterministic probabilistic binary normalization.
   * Fixes to bilingual search, incremental doc vectors.
 
 ### Version 3.8 ###
 
   * Flag config changed to an instance rather than global variables.
-    * Deliberately few user-visible changes. One main change is that index-building routines should set `-luceneindexpath FOO` explicitly, rather than just writing (say) `BuildIndex FOO`.
+    * Deliberately few user-visible changes. One main change is that index-building routines should set `-luceneindexpath FOO` explicitly, rather than just writing (say) `[[BuildIndex]] FOO`.
     * Many other improvements / simplifications to individual flags.
   * APIs updated to work with Lucene 3.6.x. This change is not backward-compatible.
   * Significant speedup to search calls for large number of results. (With thanks to Christian Prokopp.)
@@ -50,7 +50,7 @@ Other changes include:
 
 ### Version 3.6 ###
 
-  * Addition of SemanticVectorsCollider, used in experiments that measure frequency of random vectors overlapping over different fields and dimensions.
+  * Addition of [[SemanticVectors]]Collider, used in experiments that measure frequency of random vectors overlapping over different fields and dimensions.
   * Several improvements to PSI, notably the support for `S(united_states)*S(mexico)*E(dollar)` type notation for queries including subspace queries.
   * Added support for idf termweighting in LSA.
   * Changed negation term from `NOT` to `~NOT`, and fixed tests accordingly.
@@ -60,7 +60,7 @@ Other changes include:
 
 ### Version 3.4 ###
 
-Main addition is PredicationBasedSemanticIndexing (PSI). Works with real, complex, and binary numbers. This is a big advance, thanks again to Trevor Cohen.
+Main addition is [[PredicationBasedSemanticIndexing]] (PSI). Works with real, complex, and binary numbers. This is a big advance, thanks again to Trevor Cohen.
 
 Also (related) introduced better support for binary orthogonalization, binding and bundling operations on complex vectors.
 
@@ -80,7 +80,7 @@ Several other small consistency fixes and progress with vector binding. Thanks t
 
 ### Version 3.0 ###
 
-The major version update is TypedVectors. Set `-vectortype` to real, complex, or binary to build vector stores with vectors taking values over different ground fields. Search processes automatically parse the vector type and dimension from the header line in the vector store file. Vector store files without header will no longer be supported.
+The major version update is [[TypedVectors]]. Set `-vectortype` to real, complex, or binary to build vector stores with vectors taking values over different ground fields. Search processes automatically parse the vector type and dimension from the header line in the vector store file. Vector store files without header will no longer be supported.
 
 Introduced flags `-stdev` to report result scores as standard deviations from mean result, and `-searchresultsminscore` to reduce results to only those with scores above a certain threshold.
 
@@ -88,7 +88,7 @@ Introduced a verbatim logger class, which reduces a lot of logging verbosity whi
 
 ### Version 2.4 ###
 
-Support for FilteredSearchResults.
+Support for [[FilteredSearchResults]].
 
 Support for Porter Stemming in the pitt.search.Lucene package (thanks particularly to Siddhartha Jonnalagadda).
 
@@ -114,7 +114,7 @@ Moved javadocs to latest-stable directory.
 
 Removed lowercasing of flag-values.
 
-Fixed out-of-bounds error in BuildPositionalIndex. (Fixes [issue 28](https://code.google.com/p/semanticvectors/issues/detail?id=28).)
+Fixed out-of-bounds error in [[BuildPositionalIndex]]. (Fixes [issue 28](https://code.google.com/p/semanticvectors/issues/detail?id=28).)
 
 Using Java logging instead of printing logs to stderr. Search results still printed to stdout.
 
@@ -150,7 +150,7 @@ directions (random index as cue for permuted vectors or vice versa) of search.
 When combined with term weighting (as occurs when -indexFilePath is used with
 Search) this seems to produce reasonable results with reciprocity.
 
-Added [CompareTermsBatch](http://semanticvectors.googlecode.com/svn/trunk/doc/pitt/search/semanticvectors/CompareTermsBatch.html) and related modifications to Flags, and the convention that normalizing the zero vector returns zero. Thanks to Andrew Mackinlay for these enhancements.
+Added [[[CompareTerms]]Batch](http://semanticvectors.googlecode.com/svn/trunk/doc/pitt/search/semanticvectors/[[CompareTerms]]Batch.html) and related modifications to Flags, and the convention that normalizing the zero vector returns zero. Thanks to Andrew Mackinlay for these enhancements.
 
 Committed implementations of TRRI and RRI as per the Reflective Random Indexing paper (to appear).
 
@@ -160,7 +160,7 @@ Fixed "-numsearchresults" argument which was being ignored by Search. Fixed lowe
 
 Main improvement - new Flags.java for handling all command line flags and command line argument parsing. Still could do with improvements and better documentation, but much better than our previous ad hoc parsing in each class with a main() method.
 
-One positive side effect is that some flags that were unnecessarily specific now work more generally, e.g., regex search works for all vector store clients, not just in [CompareTerms](http://semanticvectors.googlecode.com/svn/trunk/doc/pitt/search/semanticvectors/CompareTerms.html).
+One positive side effect is that some flags that were unnecessarily specific now work more generally, e.g., regex search works for all vector store clients, not just in [[[CompareTerms]]](http://semanticvectors.googlecode.com/svn/trunk/doc/pitt/search/semanticvectors/[[CompareTerms]].html).
 
 Addition of balanced\_permutation search.
 
@@ -168,7 +168,7 @@ Fixed some bugs in bilingual indexing.
 
 ### Version 1.18 ###
 
-Added regex query generation to [CompareTerms](http://semanticvectors.googlecode.com/svn/trunk/doc/pitt/search/semanticvectors/CompareTerms.html). Not added to main Search yet but would be easy to add here too.
+Added regex query generation to [[[CompareTerms]]](http://semanticvectors.googlecode.com/svn/trunk/doc/pitt/search/semanticvectors/[[CompareTerms]].html). Not added to main Search yet but would be easy to add here too.
 
 Added clusterOverlapMeasure to [ClusterVectorStore](http://semanticvectors.googlecode.com/svn/trunk/doc/pitt/search/semanticvectors/ClusterVectorStore.html). Only works for Bible chapters so far, would be easy to extend to other data.
 
@@ -190,25 +190,25 @@ Improved VectorStore implementation to close vector stores properly.
 
 Trevor found and fixed a bug in the permutation indexing code. Dominic took the opportunity to add more conformant usage statements and exception handling for [ClusterVectorStore](http://semanticvectors.googlecode.com/svn/trunk/doc/pitt/search/semanticvectors/ClusterVectorStore.html).
 
-PermutationSearch is really cool, give it a try.
+[[PermutationSearch]] is really cool, give it a try.
 
 ### Version 1.14 ###
 
-Main feature addition is that of permutation and directional indexing and search (see PermutationSearch). This is a new method for encoding and decoding word order in vector space models, introduced by [Sahlgren et al (2008)](http://www.sics.se/~mange/papers/permutationsCogSci08.pdf). Thanks to Trevor Cohen for the implementation in SemanticVectors.
+Main feature addition is that of permutation and directional indexing and search (see [[PermutationSearch]]). This is a new method for encoding and decoding word order in vector space models, introduced by [Sahlgren et al (2008)](http://www.sics.se/~mange/papers/permutationsCogSci08.pdf). Thanks to Trevor Cohen for the implementation in [[SemanticVectors]].
 
-Other work has been to improve exception handling so that SemanticVectors can be used as a library by other Java applications, in particular [ActiveMath](http://www.activemath.org). SemanticVectors now has no hard-coded System.exit() calls, but throws standard exceptions and one new ZeroVectorException. Thanks to Dominik Jednoralski for leading this effort.
+Other work has been to improve exception handling so that [[SemanticVectors]] can be used as a library by other Java applications, in particular [ActiveMath](http://www.activemath.org). [[SemanticVectors]] now has no hard-coded System.exit() calls, but throws standard exceptions and one new [[ZeroVectorException]]. Thanks to Dominik Jednoralski for leading this effort.
 
 ### Version 1.12 ###
 
 **Indexing Improvements**
 
-Added IncrementalDocVectors, which enables document vectors to be built for large collections whose document vectors won't fit in memory.
+Added [[IncrementalDocVectors]], which enables document vectors to be built for large collections whose document vectors won't fit in memory.
 
 Added support for training cycles, which enables vectors to be learned in several iterations by substituting learned vectors for initial random term or document vectors.
 
 **Search Improvements**
 
-Added support for -results command line flag; behavior consistent with similar usage in ClusterResults.
+Added support for -results command line flag; behavior consistent with similar usage in [[ClusterResults]].
 
 Added much more documentation for search options.
 
@@ -216,7 +216,7 @@ Added much more documentation for search options.
 
 Added more vector store options (including VectorStoreSparseRAM) and refactored vector building classes to be able to use different kinds of basic vector stores as appropriate.
 
-Added VectorUtils for converting between sparse (short[.md](.md)) and full (float[.md](.md)) vectors.
+Added [[VectorUtils]] for converting between sparse (short[.md](.md)) and full (float[.md](.md)) vectors.
 
 ### Version 1.10 ###
 
@@ -232,26 +232,26 @@ Also added a routine to cluster all vectors in a particular datastore (rather th
 
 2008-05-19
 
-As well as the 1.7 changes described below, PositionalIndexes (HAL / context window) functionality was added by Trevor Cohen.
+As well as the 1.7 changes described below, [[PositionalIndexes]] (HAL / context window) functionality was added by Trevor Cohen.
 
 ### Version 1.7 (devel) ###
 
-Many changes have been made, initially for the Oxford presentation and SemanticVectors paper, and clustering for the UPitt collaboration.
+Many changes have been made, initially for the Oxford presentation and [[SemanticVectors]] paper, and clustering for the UPitt collaboration.
 
   1. `VectorSearcher.java` and `Search.java` classes have been significantly refactored.
     1. The separate `VectorSearcher` implementations (Sum, Tensor, etc.) now do a lot more of the query parsing and initialization work.
     1. `VectorSearcher.getScore()` no longer takes a `queryVector` and `testVector`: the query statements are now built into the state of the `VectorSearcher`, and only a `testVector` is needed for `getScore()`.
     1. A command-line option `-searchtype` enables the user to state a value which tells `Search.java` which kind of VectorSearcher to create.
     1. The Tensor and Convolution options take their training relations as tilde separated pairs, e.g., `java pitt.search.semanticvectors.Search -searchtype tensor abraham~sarah joseph~mary ahab`. (Ideally this would give the top result `jezebel`, but doesn't ...)
-  1. Clustering functionality is provided by `ClusterResults.java`. Clustering is done after search, there is as yet no interface for providing a list of terms to get vectors for and cluster, though this would be easy to do.
-  1. Also, a `BuildModel` class has been added - I'd like to deprecate `BuildIndex` in favour of `BuildModel` to avoid confusion with Lucene indexing.
+  1. Clustering functionality is provided by `[[ClusterResults]].java`. Clustering is done after search, there is as yet no interface for providing a list of terms to get vectors for and cluster, though this would be easy to do.
+  1. Also, a `BuildModel` class has been added - I'd like to deprecate `[[BuildIndex]]` in favour of `BuildModel` to avoid confusion with Lucene indexing.
 
 ### Release 1.6 ###
 
 2008-03-18
 
-  1. Bilingual models implemented - see BilingualModels.
-  1. Plain text interchange format and tools implemented - see VectorStoreFormats.
+  1. Bilingual models implemented - see [[BilingualModels]].
+  1. Plain text interchange format and tools implemented - see [[VectorStoreFormats]].
   1. `build.xml` changed so that the source distributions ship with just `src/` directory and build file: the rest is automatically generated and there seems to be no good reason for taking any more bandwidth.
   1. Beginnings of a testing suite have been created. Tests don't ship with the main package, and should be checked out by developers from svn.
 
@@ -261,9 +261,9 @@ Many changes have been made, initially for the Oxford presentation and SemanticV
 
 Two main improvements.
 
-  1. Setting of dimensions, seedlength and minimum term frequency all done using command line arguments (see `BuildIndex`). Number of dimensions is now stored in a small header for vector files created by `VectorStoreWriter`, and this is read by `VectorStoreReader`. If absent, `VectorStoreReader` tries the default value (200) or failing that, dies and tells you to rebuild indexes. So there is some backwards compatibility with indexes made with older versions of the software, but some indexes will need to be rebuilt. Thanks to Trevor Cohen for most of these improvements.
+  1. Setting of dimensions, seedlength and minimum term frequency all done using command line arguments (see `[[BuildIndex]]`). Number of dimensions is now stored in a small header for vector files created by `VectorStoreWriter`, and this is read by `VectorStoreReader`. If absent, `VectorStoreReader` tries the default value (200) or failing that, dies and tells you to rebuild indexes. So there is some backwards compatibility with indexes made with older versions of the software, but some indexes will need to be rebuilt. Thanks to Trevor Cohen for most of these improvements.
 
-  1. Query building code is now equipped with negation, supporting the same functionality as Infomap-NLP. `CompoundQueryBuilder` parses queries and sees if they have a "NOT" term in them, `VectorUtils` has the function for orthogonalizing these query sets.
+  1. Query building code is now equipped with negation, supporting the same functionality as Infomap-NLP. `CompoundQueryBuilder` parses queries and sees if they have a "NOT" term in them, `[[VectorUtils]]` has the function for orthogonalizing these query sets.
 
 ### Release 1.2 ###
 
@@ -289,7 +289,7 @@ Scoring methods implemented so far include cosine similarity and two product sim
 
 2007-10-30
 
-At the request of one research user, added the `CompareTerms` class and command line interface to enable term-term comparison. Also refactored query vector generation, adding the `CompoundVectorBuilder` class which both `Search` and `CompareTerms` use.
+At the request of one research user, added the `[[CompareTerms]]` class and command line interface to enable term-term comparison. Also refactored query vector generation, adding the `CompoundVectorBuilder` class which both `Search` and `[[CompareTerms]]` use.
 
 Also improved javadoc.
 

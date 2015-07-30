@@ -1,8 +1,8 @@
-# How to Contribute to SemanticVectors #
+# How to Contribute to [[SemanticVectors]] #
 
 ## What to Contribute ##
 
-New ideas are the most welcome! But if you're looking for suggestions, or want to check if something has already been discussed, see the [Ideas](Ideas.md) page.
+New ideas are the most welcome! But if you're looking for suggestions, or want to check if something has already been discussed, see the [[[Ideas]]]([[Ideas]].md) page.
 
 ## Bug Reports and Feature Requests ##
 

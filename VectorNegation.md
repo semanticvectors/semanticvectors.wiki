@@ -1,6 +1,6 @@
 # Vector Negation #
 
-SemanticVectors has a vector negation feature as part of the suite of quantum logical connectives, which enables the user to remove as well as adding areas of meaning from a query vector. To try queries with vector negation, put the string `~NOT` (case-sensitive!) in the middle of your query terms.
+[[SemanticVectors]] has a vector negation feature as part of the suite of quantum logical connectives, which enables the user to remove as well as adding areas of meaning from a query vector. To try queries with vector negation, put the string `~NOT` (case-sensitive!) in the middle of your query terms.
 
 E.g., with LSA and idf term weighting, the term Pharaoh has the following associations, many from the story of Joseph:
 

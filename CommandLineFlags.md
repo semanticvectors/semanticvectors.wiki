@@ -1,14 +1,14 @@
-# Command-Line Flags in SemanticVectors #
+# Command-Line Flags in [[SemanticVectors]] #
 
 ## Overview ##
 
-Flags can be added to the FlagConfig class, they are automatically parsed, and can then be accessed from an appropriate FlagConfig instance. Many classes take a reference to such a FlagConfig instance as part of their state, so this information is usually accessible.
+Flags can be added to the [[FlagConfig]] class, they are automatically parsed, and can then be accessed from an appropriate [[FlagConfig]] instance. Many classes take a reference to such a [[FlagConfig]] instance as part of their state, so this information is usually accessible.
 
 The benefit of the system is that it's very easy to add and use new flags. This encourages people to experiment with semantic vectors. It can lead to consistency and reliability issues, but so far (over some years) these have not been a problem as far as we know.
 
 ## List of Flags ##
 
-See the [Javadoc](http://semanticvectors.googlecode.com/svn/javadoc/latest-stable/pitt/search/semanticvectors/FlagConfig.html).
+See the [Javadoc](http://semanticvectors.googlecode.com/svn/javadoc/latest-stable/pitt/search/semanticvectors/[[FlagConfig]].html).
 
 ## Current Status (Instance Flag Variables) ##
 

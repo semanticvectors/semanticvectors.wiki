@@ -2,9 +2,9 @@
 
 The technique of using vector coordinate permutations (also interpreted as rotations) to investigate the effect of word order on vector semantics has recently been introduced by [Sahlgren, Holst & Kanerva (2008)](http://www.sics.se/~mange/papers/permutationsCogSci08.pdf).
 
-To build a permutation or directional index (using SemanticVectors v1.16 or later), follow the instructions for building PositionalIndexes, but using the additional command line option `-indextype permutation` or `-indextype directional`. A permutation index encodes the position of each term relative to each other term within a sliding window, while a directional index encodes whether a term occurs before or after each other term in this sliding window. The directional approach was first used in Burgess and Lund's HAL model.
+To build a permutation or directional index (using [[SemanticVectors]] v1.16 or later), follow the instructions for building [[PositionalIndexes]], but using the additional command line option `-indextype permutation` or `-indextype directional`. A permutation index encodes the position of each term relative to each other term within a sliding window, while a directional index encodes whether a term occurs before or after each other term in this sliding window. The directional approach was first used in Burgess and Lund's HAL model.
 
-To search, use the normal Search program with the option `-searchtype PERMUTATION`, and use the options '-q randomvectors.bin' and  `-s permtermvectors.bin` to tell the search to use the default output of BuildPositionalIndex.
+To search, use the normal Search program with the option `-searchtype PERMUTATION`, and use the options '-q randomvectors.bin' and  `-s permtermvectors.bin` to tell the search to use the default output of [[BuildPositionalIndex]].
 
 Query syntax uses a question mark "?" character to denote the target location, so that (e.g.) a search for "Martin ? King" would ideally return the result "Luther". The question mark must be used once and only once in the current implementation. If anyone has a good idea for figuring out the mathematics for two or more question marks, please [send us a message](http://groups.google.com/group/semanticvectors), if only to let us know how to contact you!
 

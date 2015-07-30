@@ -4,7 +4,7 @@ For those seeking an in-depth discussion of PSI, see [Reasoning with vectors: a 
 
 Predication-based Semantic Indexing, or PSI, is an application of distributional semantic techniques to reasoning and inference. This is exciting because traditionally the areas of empirical learning and deductive inference have been treated quite separately in linguistics and artificial intelligence, but in the last few years we have seen techniques from both areas working together. PSI is one such technique.
 
-PSI starts with a collection of known facts or observations, and combines them into a single semantic vector model in which concepts and relationships are both represented. Then the usual tools for constructing query vectors and searching for results in SemanticVectors can be used to suggest new facts that have not been observed or recorded before. In some ways this is like using SemanticVectors as a kind of automated theorem prover: but it is much faster and noise-tolerant than traditional symbolic theorem provers. (Of course, one could reverse "noise-tolerant" and say that symbolic theorem provers are more "exact" than PSI: so PSI complements, it does not replace, traditional theorem proving.)
+PSI starts with a collection of known facts or observations, and combines them into a single semantic vector model in which concepts and relationships are both represented. Then the usual tools for constructing query vectors and searching for results in [[SemanticVectors]] can be used to suggest new facts that have not been observed or recorded before. In some ways this is like using [[SemanticVectors]] as a kind of automated theorem prover: but it is much faster and noise-tolerant than traditional symbolic theorem provers. (Of course, one could reverse "noise-tolerant" and say that symbolic theorem provers are more "exact" than PSI: so PSI complements, it does not replace, traditional theorem proving.)
 
 ## Subject-Predicate-Object Triples or Predications ##
 
@@ -27,7 +27,7 @@ This is an example of a "triple store", a way of representing individual facts t
 
 The process for building a semantic vector model from a triple store is conceptually as follows:
 
-  * Create an [elemental vector](ElementalVector.md) _E(A)_ for each item _A_ in the input triple store file.
+  * Create an [elemental vector]([[ElementalVector]].md) _E(A)_ for each item _A_ in the input triple store file.
     * Also create a semantic vector _S(A)_ for the item, initially zero.
   * Create a operation on vectors _O(R)_ for each type of predicate or relation _R_ in the input.
   * Go through the training data. When the predication _A R B_ (also written _R(A, B)_ is encountered, increment the semantic vector for _A_ with the operation for _R_ applied to the elemental vector for _B_. In symbols:
@@ -35,7 +35,7 @@ The process for building a semantic vector model from a triple store is conceptu
 R(A, B) => S(A) += O(R)(E(B)).
 ```
 
-In practice, we have experimented with two kinds of operators for relations. The first version worked with permutations, in much the same way as PermutationSearch. The current implementation uses the [Vector.bind()](http://semanticvectors.googlecode.com/svn/javadoc/latest-stable/pitt/search/semanticvectors/vectors/Vector.html#bind(pitt.search.semanticvectors.vectors.Vector)) operation, as in the theory of Vector Symbolic Architectures. In this version, no extra representation of "operators" is necessary: instead, we create an elemental vector _E(R)_ for each type of relation _R_, and the training process is implemented as
+In practice, we have experimented with two kinds of operators for relations. The first version worked with permutations, in much the same way as [[PermutationSearch]]. The current implementation uses the [Vector.bind()](http://semanticvectors.googlecode.com/svn/javadoc/latest-stable/pitt/search/semanticvectors/vectors/Vector.html#bind(pitt.search.semanticvectors.vectors.Vector)) operation, as in the theory of Vector Symbolic Architectures. In this version, no extra representation of "operators" is necessary: instead, we create an elemental vector _E(R)_ for each type of relation _R_, and the training process is implemented as
 ```
 R(A, B) => S(A) += E(R)*(E(B)),
 ```
@@ -43,7 +43,7 @@ where "`*`" is the bind operation of the VSA in question.
 
 ## Distribution and Worked Examples ##
 
-PSI is integrated and available in SemanticVectors as of version 3.4, and works with real, binary, and complex vectors.
+PSI is integrated and available in [[SemanticVectors]] as of version 3.4, and works with real, binary, and complex vectors.
 
 To get an example working, get the [nationalfacts.txt](https://code.google.com/p/semanticvectors/source/browse/trunk/test/testdata/nationalfacts/nationalfacts.txt) file from the test directory, and run
 
@@ -103,7 +103,7 @@ Search output follows ...
 
 PSI supplements traditional tools for artificial inference by giving "nearby" results. In cases where there is a single clear winner, this recovers the behavior of giving "one right answer". But in cases where there are several possible plausible answers, it can be a great benefit to have robust approximate answers. This has been applied to questions like "Which drugs that have already been developed and approved might help to inhibit the growth of prostate cancer cells?"
 
-PSI is also fast. Every query expression gets resolved to a vector (so far usually a single vector), so once a query expression has been constructed, the search phase is just the same speed as any other search for related terms or documents using SemanticVectors. This is a big deal for computationally hard problems: an inference engine that runs as fast as a search engine could have many practical uses that were previously prohibitively slow or computationally intensive.
+PSI is also fast. Every query expression gets resolved to a vector (so far usually a single vector), so once a query expression has been constructed, the search phase is just the same speed as any other search for related terms or documents using [[SemanticVectors]]. This is a big deal for computationally hard problems: an inference engine that runs as fast as a search engine could have many practical uses that were previously prohibitively slow or computationally intensive.
 
 ## References / Further Reading ##
 

@@ -2,7 +2,7 @@
 
 ## Finding Related Terms ##
 
-SemanticVectors can be used to find related terms and concepts to a target term. For example, with the index built from the King James Bible, a search for related terms to "Asher", one of the sons of Jacob, returns the names of other members of the family, with later results mixed with terms related to kinship more generally:
+[[SemanticVectors]] can be used to find related terms and concepts to a target term. For example, with the index built from the King James Bible, a search for related terms to "Asher", one of the sons of Jacob, returns the names of other members of the family, with later results mixed with terms related to kinship more generally:
 
 ```
 $ java pitt.search.semanticvectors.Search asher
@@ -26,21 +26,21 @@ Search output follows ...
 
 Applications for such term-similarity models include Automatic Thesaurus Generation and Query Expansion.
 
-SemanticVectors has many different term-weighting and [search options](SearchOptions.md) that enable you to find related terms using a range of features and structural relationships.
+[[SemanticVectors]] has many different term-weighting and [search options]([[SearchOptions]].md) that enable you to find related terms using a range of features and structural relationships.
 
 ## Finding Related Documents ##
 
-See DocumentSearch.
+See [[DocumentSearch]].
 
 ## Clustering and Visualization ##
 
 Clustering and visualization can help to see groups of related concepts, and general themes across entire datasets.
 [Project Thorngat](http://lab.cisti-icist.nrc-cnrc.gc.ca/cistilabswiki/index.php/Torngat1) is a great example, creating concept maps to support the search experience for users of digital libraries.
 
-Some basic tools to get started are described on the ClusteringAndVisualization page.
+Some basic tools to get started are described on the [[ClusteringAndVisualization]] page.
 
 ## Reasoning over a Knowledge Base ##
 
-See PredicationBasedSemanticIndexing.
+See [[PredicationBasedSemanticIndexing]].
 
 ### More to come ... ###
