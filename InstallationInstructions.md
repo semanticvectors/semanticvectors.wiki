@@ -33,7 +33,7 @@ You won't be able to alter the programs beyond the configuration that's possible
 ## Compiling from Source - Package Installation ##
 
   * Install maven.
-  * [Checkout the project](https://code.google.com/p/semanticvectors/source/checkout) from source.
+  * [Checkout the project](https://github.com/semanticvectors/semanticvectors) from source. See the various "Clone" links.
   * Run `mvn clean install`.
 
 If you might be making changes to the code, or want to try out new features that are checked in but not yet in the numbered releases, please consider checking out the most recent version from the svn repository. If you make changes that turn out to be useful, please write to us and tell us about them, and we'll probably urge you to submit them to the repository.
