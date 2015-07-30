@@ -20,6 +20,6 @@ SV version 1.30 and higher works with Lucene 3.0 and higher, but not with Lucene
 
 ### Other Packages Involving Lucene ###
 
-See SolrAnd[[SemanticVectors]] if you're using SOLR to build your Lucene indexes.
+See [[SolrAndSemanticVectors]] if you're using SOLR to build your Lucene indexes.
 
 With [OpenSuse](http://www.opensuse.org/) there have been some problems getting the default Lucene installation to work with [[SemanticVectors]]. So far the advice is to go with a direct Lucene install - see this [message thread](http://groups.google.com/group/semanticvectors/browse_thread/thread/7d121625e96d08f6?hl=en_US#).
