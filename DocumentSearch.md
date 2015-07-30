@@ -77,7 +77,7 @@ For users wishing to incorporate document search into programmatic calls, the ba
 For example, if you want to search for documents related to "my search terms", you might write something like the following:
 
 ```
-[[FlagConfig]] config = [[FlagConfig]].get[[FlagConfig]]( ... appropriate command-line string arguments ... );
+FlagConfig config = FlagConfig]].getFlagConfig( ... appropriate command-line string arguments ... );
 CloseableVectorStore queryVecReader = VectorStoreReader.openVectorStore(config.termvectorsfile(), config), 
 CloseableVectorStore resultsVecReader = VectorStoreReader.openVectorStore(config.docvectorsfile(), config);
 LuceneUtils luceneUtils = new LuceneUtils(config.luceneindexpath()); 
