@@ -5,7 +5,7 @@
 ## Getting Started
 See [[GettingStarted]] and the maven semanticvectors artifact.
 More installation help can be found in the [[InstallationInstructions]].
-Java API Documentation is at http://semanticvectors.googlecode.com/svn/javadoc/latest-stable/index.html.
+Java API Documentation is at http://htmlpreview.github.io/?https://github.com/semanticvectors/semanticvectors/blob/gh-pages/gh-pages/apidocs/index.html.
 There are a range of [[SearchOptions]], and help on using [[SemanticVectors]] for [[DocumentSearch]].
 Some proposed research and development suggestions are on the [[Ideas]] page.
 Algorithms and Techniques
