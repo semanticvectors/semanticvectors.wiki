@@ -21,6 +21,9 @@ The package was created as part of a project by the University of Pittsburgh Off
 There are many ways to get involved, as an end user and a contributor.
 
 Issues and Bugs. Issues and bugs can be posted using the Issues tab above.
+
 User Group. More general questions and discussions may be posted at the group webpage, http://groups.google.com/group/semanticvectors.
+
 Developer Contributions. For development, see [[HowToContribute]]. For suggestions on what to contribute, you could start with the [[Ideas]] page.
-Projects Using Semantic Vectors. There is a list of [[ProjectsUsing[[SemanticVectors]]]]. Please visit this page and leave comments if you know of any.
+
+Projects Using Semantic Vectors. There is a list of [[ProjectsUsingSemanticVectors]]. Please visit this page and leave comments if you know of any.
