@@ -44,7 +44,7 @@ If this fails or is too daunting (which it may be, there's a lot going on and ge
 
   * Create a Lucene index using the Lucene demo, by running `java org.apache.lucene.demo.IndexFiles -docs $PATH_TO_READ_YOUR_CORPUS [-index $PATH_TO_WRITE_YOUR_INDEX]`.
     * This will create a Lucene index in the new directory given by your `-index` argument (which defaults to the name `index` if you leave this flag out).
-  * Create term and document vectors by running `java pitt.search.semanticvectors.[[BuildIndex]] -luceneindexpath $INDEX_MADE_ABOVE`.
+  * Create term and document vectors by running `java pitt.search.semanticvectors.BuildIndex -luceneindexpath $INDEX_MADE_ABOVE`.
     * (In SV versions before 3.8, this path is given as the remaining command-line argument after all flags have been parsed.)
   * To search the resulting model, run `java pitt.search.semanticvectors.Search QUERYTERMS`.
   * If the upper case term `NOT` appears in your `QUERYTERMS`, the query parser will add the terms preceding the `NOT` term and negate all the terms after it. See [[VectorNegation]].
@@ -54,7 +54,7 @@ If this fails or is too daunting (which it may be, there's a lot going on and ge
 
 ### Command-Line Flags ###
 
-For more on configuration options, see [[[CommandLineFlags]]]([[CommandLineFlags]].md).
+For more on configuration options, see [[CommandLineFlags]].
 
 ## Training Cycles ##
 
