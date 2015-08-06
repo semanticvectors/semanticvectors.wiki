@@ -8,7 +8,7 @@ The benefit of the system is that it's very easy to add and use new flags. This 
 
 ## List of Flags ##
 
-See the [Javadoc](http://semanticvectors.googlecode.com/svn/javadoc/latest-stable/pitt/search/semanticvectors/[[FlagConfig]].html).
+See the [Javadoc](https://htmlpreview.github.io/?https://raw.githubusercontent.com/semanticvectors/semanticvectors/gh-pages/apidocs/pitt/search/semanticvectors/FlagConfig.html)
 
 ## Current Status (Instance Flag Variables) ##
 
