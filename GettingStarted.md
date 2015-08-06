@@ -31,4 +31,4 @@ Developers will almost certainly want to read [[InstallationInstructions]], [[Ho
 
 # Building and Searching Models #
 
-See [[InstallationInstructions#To_Build_and_Search_a_Model]].
+See [[InstallationInstructions#To_Build_and_Search_a_Model https://github.com/semanticvectors/semanticvectors/wiki/InstallationInstructions#to-build-and-search-a-model]].
