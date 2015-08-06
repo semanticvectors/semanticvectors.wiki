@@ -1,6 +1,6 @@
 An _elemental vector_ is an automatically generated vector generated in a semantic vector space. Elemental vectors can be generated for terms, documents, predicate or relation types, and more or less anything else. The important point is that elemental vectors are generated without reference to the surrounding context --- they are not the result of training.
 
-See [ElementalGenerationMethod](https://semanticvectors.googlecode.com/svn/javadoc/latest-stable/pitt/search/semanticvectors/[[ElementalVector]]Store.ElementalGenerationMethod.html) and the [-elementalmethod](https://semanticvectors.googlecode.com/svn/javadoc/latest-stable/pitt/search/semanticvectors/[[FlagConfig]].html#elementalmethod()) flag.
+See [ElementalGenerationMethod](https://htmlpreview.github.io/?https://raw.githubusercontent.com/semanticvectors/semanticvectors/gh-pages/apidocs/pitt/search/semanticvectors/ElementalVectorStore.ElementalGenerationMethod.html) and the [-elementalmethod](https://htmlpreview.github.io/?https://raw.githubusercontent.com/semanticvectors/semanticvectors/gh-pages/apidocs/pitt/search/semanticvectors/FlagConfig.html#elementalmethod--) flag.
 
 The ways of generating elemental vectors include:
 
