@@ -1,6 +1,7 @@
 # The Semantic Vectors Package
 
-[[SemanticVectors]] creates semantic [[WordSpace]] models from free natural language text. Such models are designed to represent words and documents in terms of underlying concepts. They can be used for many semantic (concept-aware) matching tasks such as automatic thesaurus generation, knowledge representation, and concept matching. These are described more thoroughly in the [[UseCases]] page.
+[[SemanticVectors]] creates semantic [[WordSpace]] models from free natural language text. Such models are designed to represent words and documents in terms of underlying concepts. They can be used for many semantic (concept-aware) matching tasks such as automatic thesaurus generation, knowledge representation, and concept matching. These are described more thoroughly in the [[UseCases]] page. If you have a question about how to use the package or whether a new use-case can be supported, please look through these Wiki pages and archives of the 
+[User Group](http://groups.google.com/group/semanticvectors).
 
 ## Getting Started
 See [[GettingStarted]] and the maven semanticvectors artifact.
