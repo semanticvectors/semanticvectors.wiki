@@ -4,7 +4,7 @@
 [User Group](http://groups.google.com/group/semanticvectors).
 
 ## Getting Started
-See [[GettingStarted]] and the maven semanticvectors artifact.
+See [[GettingStarted]] and the [maven semanticvectors artifact](http://search.maven.org/#artifactdetails%7Cpitt.search%7Csemanticvectors%7C5.8%7Cjar).
 More installation help can be found in the [[InstallationInstructions]].
 
 Java API Documentation is at http://htmlpreview.github.io/?https://github.com/semanticvectors/semanticvectors/blob/gh-pages/apidocs/index.html.
