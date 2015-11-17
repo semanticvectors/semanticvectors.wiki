@@ -19,7 +19,6 @@ For versions before 5.0, you have to set up the dependencies on Lucene and other
   * Make sure that you have the [Apache Lucene](http://lucene.apache.org/java/docs/) core and demo jar files (and the analyzers and queryparser jar files for Lucene and [[SemanticVectors]] versions 4.0 and higher).
     * Add the `lucene-analyzers-common-$VERSION.jar`, `lucene-core-$VERSION.jar`  `lucene-demo-$VERSION.jar`, and `lucene-queryparser-$VERSION.jar` to your `CLASSPATH`, where `$VERSION` is your Lucene version.
     * For Lucene pre-4.0 ([[SemanticVectors]] pre-4.0), only Lucene core and demo jars are required. See also [[LuceneCompatibility]].
-    * To test this, run `java org.apache.lucene.demo.IndexFiles` on the directory containing the corpus from which you'd like to build a SemanticVector model. You'll need to do this anyway, so might as well do it first to check your Lucene installation.
 
 ## Binary Installation from Jar Distribution ##
 
@@ -42,8 +41,8 @@ If this fails or is too daunting (which it may be, there's a lot going on and ge
 
 ## To Build and Search a Model ##
 
-  * Create a Lucene index using the Lucene demo, by running `java org.apache.lucene.demo.IndexFiles -docs $PATH_TO_READ_YOUR_CORPUS [-index $PATH_TO_WRITE_YOUR_INDEX]`.
-    * This will create a Lucene index in the new directory given by your `-index` argument (which defaults to the name `index` if you leave this flag out).
+  * Create a Lucene index using the Lucene demo, by running `java pitt.search.semanticvectors.IndexFilePositions $PATH_TO_READ_YOUR_CORPUS`
+    * This will create a Lucene index in the `positional_index` directory.
   * Create term and document vectors by running `java pitt.search.semanticvectors.BuildIndex -luceneindexpath $INDEX_MADE_ABOVE`.
     * (In SV versions before 3.8, this path is given as the remaining command-line argument after all flags have been parsed.)
   * To search the resulting model, run `java pitt.search.semanticvectors.Search QUERYTERMS`.
