@@ -41,7 +41,7 @@ If this fails or is too daunting (which it may be, there's a lot going on and ge
 
 ## To Build and Search a Model ##
 
-  * Create a Lucene index using the Lucene demo, by running `java pitt.search.semanticvectors.IndexFilePositions $PATH_TO_READ_YOUR_CORPUS`
+  * Create a Lucene index by running `java pitt.search.lucene.IndexFilePositions $PATH_TO_READ_YOUR_CORPUS`
     * This will create a Lucene index in the `positional_index` directory.
   * Create term and document vectors by running `java pitt.search.semanticvectors.BuildIndex -luceneindexpath $INDEX_MADE_ABOVE`.
     * (In SV versions before 3.8, this path is given as the remaining command-line argument after all flags have been parsed.)
