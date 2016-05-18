@@ -6,6 +6,14 @@ Flags can be added to the [[FlagConfig]] class, they are automatically parsed, a
 
 The benefit of the system is that it's very easy to add and use new flags. This encourages people to experiment with semantic vectors. It can lead to consistency and reliability issues, but so far (over some years) these have not been a problem as far as we know.
 
+## Basic Usage ##
+
+Put flags and their values between the Java command and any search arguments.
+
+E.g., For building an index, `$ java pitt.search.semanticvectors.BuildIndex -luceneindexpath ./index -mintermfrequency 10`.
+
+E.g., For searching an index `$ java pitt.search.semanticvectors.Search -queryvectorfile myvectors.bin searchterms`.
+
 ## List of Flags ##
 
 See the [Javadoc](https://htmlpreview.github.io/?https://raw.githubusercontent.com/semanticvectors/semanticvectors/gh-pages/apidocs/pitt/search/semanticvectors/FlagConfig.html)
