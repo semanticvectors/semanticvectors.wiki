@@ -8,7 +8,7 @@ The query file is set using the `-queryvectorfile` option and the search file is
 
 ### Searching for Documents using Terms ###
 
-The default `[[BuildIndex]]` command build both term vectors (`termvectors.bin`) and document vectors (`docvectors.bin`). To search for document vectors closest to the vector for `Abraham`, you would therefore use the command:
+The default `BuildIndex` command build both term vectors (`termvectors.bin`) and document vectors (`docvectors.bin`). To search for document vectors closest to the vector for `Abraham`, you would therefore use the command:
 
 `java pitt.search.semanticvectors.Search -queryvectorfile termvectors.bin -searchvectorfile docvectors.bin Abraham`
 
