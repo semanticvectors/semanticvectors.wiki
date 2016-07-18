@@ -2,7 +2,7 @@ Latent Semantic Analysis, or LSA, was one of the earliest methods for compressin
 
 LSA usually refers specifically to the use of Singular Value Decomposition (SVD) to compress a term-document matrix, though the term has sometimes been used more generally to cover more types of distributional semantic methods.
 
-Traditional LSA is available into [[SemanticVectors]]: instead of using `java pitt.search.semanticvectors.[[BuildIndex]]`, use `java pitt.search.semanticvectors.LSA` in just the same way. This directs the learning process to use SVD instead of Random Projection.
+Traditional LSA is available into [[SemanticVectors]]: instead of using `java pitt.search.semanticvectors.BuildIndex`, use `java pitt.search.semanticvectors.LSA` in just the same way. This directs the learning process to use SVD instead of Random Projection.
 
 The Singular Value Decomposition itself is computed using the SVDLIBJ package written by Adrian Kuhn and David Erni at the University of Bern. The [[SemanticVectors]] authors are very grateful for this contribution.
 
