@@ -2,6 +2,8 @@ _As of version 5.x, the main [[SemanticVectors]] jar distribution is built using
 
 [[SemanticVectors]] depends on Apache Lucene, but not all versions of [[SemanticVectors]] work with all versions of Apache Lucene. To find the latest (and some older) versions of Apache Lucene click [here](http://lucene.apache.org/java/docs/index.html).
 
+SV 5.8 is built with Lucene 5.0.0 and ships with this version bundled into it.
+
 SV 5.6 works with (at least) Lucene 4.10.0.
 
 SV 5.4 works with (at least) Lucene 4.6.0.
