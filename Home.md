@@ -30,4 +30,7 @@ User Group. More general questions and discussions may be posted at the group we
 
 Developer Contributions. For development, see [[HowToContribute]]. For suggestions on what to contribute, you could start with the [[Ideas]] page.
 
-Projects Using Semantic Vectors. There is a list of [[ProjectsUsingSemanticVectors]]. Please visit this page and leave comments if you know of any.
+GUI. There is a GUI (Graphic User Interface) for Semantic Vectors, made by Michael Ruepp, available at 
+https://bitbucket.org/mruepp/semantic-analysis/overview. (Thanks a lot, Michael!)
+
+Projects Using Semantic Vectors. There is an old list of [[ProjectsUsingSemanticVectors]]. Please visit this page and leave comments if you know of any.
