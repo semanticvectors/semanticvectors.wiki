@@ -12,14 +12,14 @@ Use the "Issues" tab above.
 
 The best way to contribute new code is:
 
-  * Write to the [project owners](https://code.google.com/p/semanticvectors/people/list) saying what you're planning to do.
+  * Write to the project members (probably start with Dominic) saying what you're planning to do.
     * For people familiar with the codebase, it's usually a good idea and the answer is probably "yes please".
-  * [Checkout] the code from github, make your change, test as appropriate.
-  * Commit into the main branch.
+  * Checkout the code from github, make your change, test as appropriate.
+  * Submit a pull request into the main branch.
     * For larger projects with prearranged launch cycles this is intractable, but it's worked fine for us so far.
   * Use the review tools to make comments / suggestions.
 
-Don't be afraid to commit changes. The worst that can happen is that we rollback the changes and try again!
+Don't be afraid to propose and make changes. The worst that can happen is that we rollback the changes and try again!
 
 ### Small Changes / Fixes ###
 
