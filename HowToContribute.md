@@ -2,11 +2,11 @@
 
 ## What to Contribute ##
 
-New ideas are the most welcome! But if you're looking for suggestions, or want to check if something has already been discussed, see the [[[Ideas]]]([[Ideas]].md) page.
+New ideas are the most welcome! But if you're looking for suggestions, or want to check if something has already been discussed, see the [[Ideas]] page.
 
 ## Bug Reports and Feature Requests ##
 
-Use the "Issues" tab above, which takes you to https://code.google.com/p/semanticvectors/issues/list
+Use the "Issues" tab above.
 
 ## New Code and Features ##
 
@@ -14,7 +14,7 @@ The best way to contribute new code is:
 
   * Write to the [project owners](https://code.google.com/p/semanticvectors/people/list) saying what you're planning to do.
     * For people familiar with the codebase, it's usually a good idea and the answer is probably "yes please".
-  * [Checkout](https://code.google.com/p/semanticvectors/source/checkout) the code from svn, make your change, test as appropriate.
+  * [Checkout] the code from github, make your change, test as appropriate.
   * Commit into the main branch.
     * For larger projects with prearranged launch cycles this is intractable, but it's worked fine for us so far.
   * Use the review tools to make comments / suggestions.
