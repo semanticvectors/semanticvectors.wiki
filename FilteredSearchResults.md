@@ -1,5 +1,7 @@
 # Filtered Search Results #
 
+Status: This feature isn't currently enabled, this is quite an old page.
+
 Sometimes users want to filter search results based on some string matching criteria, for example, to find terms or documents with a given prefix.
 
 This can be done using the `--vectorlookupsyntax regex` command line option.
