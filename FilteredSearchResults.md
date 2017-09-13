@@ -2,7 +2,7 @@
 
 Sometimes users want to filter search results based on some string matching criteria, for example, to find terms or documents with a given prefix.
 
-As of release 2.4, this can be done using the `-vectorsearchfilterregex` command line flag.
+This can be done using the `--vectorlookupsyntax regex` command line option.
 
 For example, if you want to find the chapters in the Bible that [[SemanticVectors]] associates most closely with the term `abraham`, just use
 
@@ -23,7 +23,7 @@ $ java pitt.search.semanticvectors.Search -searchvectorfile docvectors.bin abrah
 However, if you want to see only those chapters in books with `John` in the title, instead use
 
 ```
-$ java pitt.search.semanticvectors.Search -vectorsearchfilterregex John -searchvectorfile docvectors.bin abraham
+$ java pitt.search.semanticvectors.Search -vectorlookupsyntax regex .*John.* -searchvectorfile docvectors.bin abraham
 
 ... 
 
