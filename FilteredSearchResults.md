@@ -23,7 +23,7 @@ $ java pitt.search.semanticvectors.Search -searchvectorfile docvectors.bin abrah
 However, if you want to see only those chapters in books with `John` in the title, instead use
 
 ```
-$ java pitt.search.semanticvectors.Search -vectorlookupsyntax regex .*John.* -searchvectorfile docvectors.bin abraham
+$ java pitt.search.semanticvectors.Search -vectorlookupsyntax regex -searchvectorfile docvectors.bin .*John.* 
 
 ... 
 
