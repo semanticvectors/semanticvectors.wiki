@@ -1,6 +1,12 @@
 # Filtered Search Results #
 
-Status: This feature isn't currently enabled, this is quite an old page.
+Status: This feature isn't currently enabled, this is quite an old page. (I don't even remember why I wanted to filter search results especially!)
+
+There is a somewhat similar feature that takes all vectors matching a given regex into the queryvector, e.g., java pitt.search.semanticvectors.Search -vectorlookupsyntax regex jump.*
+
+***
+
+Previous content:
 
 Sometimes users want to filter search results based on some string matching criteria, for example, to find terms or documents with a given prefix.
 
