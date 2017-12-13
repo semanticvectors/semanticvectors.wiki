@@ -26,7 +26,7 @@ However, if you care about space and time, you'll probably want to translate suc
 ### Header Information ###
 
 Both formats support a header line (in the appropriate format) that expresses the number of dimensions used by the vectors in the store, e.g., the plain text format contains a header row saying
-`-dimensions $n -vectortype $TYPE`
+`-dimension $n -vectortype $TYPE`
 (the flag `-` is used in front of the words `dimensions` and `vectortype` as an escape character, so that the header lines are parsed in exactly the same way as [[CommandLineFlags]]).
 
 As of version 3.0, [[SemanticVectors]] cannot read files without this header information.
