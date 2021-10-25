@@ -42,7 +42,7 @@ Note that the clustering algorithm is randomly initialized. It terminates when i
 
 ## Visualization ##
 
-There is also a basic visualization routine, implementing some of the work described in [Visualisation Techniques for Analysing Meaning](http://www.springerlink.com/content/148mwqt898j1vue9/) and elsewhere.
+There is also a basic visualization routine, implementing some of the work described in [Visualisation Techniques for Analysing Meaning](https://link.springer.com/chapter/10.1007%2F3-540-46154-X_14) and elsewhere.
 
   1. Build some vector indexes using `[[BuildIndex]]` or an alternative.
   1. In the directory with your vector indexes: `java pitt.search.semanticvectors.viz.PrincipalComponents $ARGS`.
